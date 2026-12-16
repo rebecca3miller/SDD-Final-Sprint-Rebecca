@@ -1,7 +1,6 @@
 package com.example.finalsprint.services;
 
 import com.example.finalsprint.entities.Product;
-import com.example.finalsprint.repositories.OrderItemRepository;
 import com.example.finalsprint.repositories.ProductRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
