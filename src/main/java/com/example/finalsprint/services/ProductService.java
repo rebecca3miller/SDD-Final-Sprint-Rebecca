@@ -40,7 +40,7 @@ public class ProductService {
             Product current = products.get(i);
             int j = i;
 
-            while (j > 0 && products.get(j - 1).getPrice() <= current.getPrice()) {
+            while (j > 0 && products.get(j - 1).getPrice() > current.getPrice()) {
                 products.set(j,  products.get(j - 1));
                 j--;
             }
