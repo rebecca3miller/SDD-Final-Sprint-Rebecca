@@ -200,20 +200,32 @@ error handling, validation and keeping my code organized.
 ## Screenshots
 
 ### PostgreSQL Database
+<img width="5712" height="4284" alt="image" src="https://github.com/user-attachments/assets/eef301ff-29bd-4c32-8198-5298c83e9bdc" />
 
 ### Postman Endpoints
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/d611d841-02f4-4d3e-934f-914ef6d00001" />
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/c1b8d96d-8607-4911-a135-8268df38b27d" />
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/b151902c-9689-46ec-8d63-90464be7e942" />
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/edfeb07b-dd0a-4e05-87f7-a156eeccad92" />
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/25e1bddb-0a74-4e11-9065-227db0a96762" />
 
 ### Binary Search Tree
-
-### Stock Reduction
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/9393d4b7-f531-49c7-a0fd-a4ad595bceb4" />
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/93fc1bad-e854-4b28-9cbb-0e3df4d1f18e" />
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/0e58e1d0-73c2-4281-8b00-ccd6256bb363" />
 
 ### Out of Stock Validation
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/1309927f-c156-4219-acea-a25cde579d0b" />
 
 ### JUnit Tests
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/092f09fb-f5ac-4290-807d-b08ecf829e03" />
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/a338fb2a-3d8e-4df1-8207-a9137fbbe9a9" />
 
 ### Maven Build Success
+<img width="5712" height="4284" alt="image" src="https://github.com/user-attachments/assets/189a6aea-7500-4d6c-887f-ad5317404be0" />
 
 ### GitHub Actions
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/c90d2479-20ed-4539-a9ad-48001e1dd591" />
 
 ## Author
 
