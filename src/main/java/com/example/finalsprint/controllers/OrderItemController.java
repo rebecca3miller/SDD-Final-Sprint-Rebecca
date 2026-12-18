@@ -16,7 +16,11 @@ public class OrderItemController {
 
     @PostMapping()
     public ResponseEntity<String> saveNewOrderItem(@RequestBody OrderItem orderItem) {
-        return ResponseEntity.ok(orderItemService.saveOrderItem(orderItem));
+        try{
+            return ResponseEntity.ok(orderItemService.saveOrderItem(orderItem));
+        } catch (IllegalArgumentException e) {
+            return ResponseEntity.badRequest().body(e.getMessage());
+        }
     }
 
     @GetMapping("/getAllOrderItems")
